@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let currentOrderData = {};
 
     // --- MOCK BACKEND URL (replace with your Replit URL) ---
-    const BACKEND_URL = 'https://your-replit-backend-url.replit.co';
+    const BACKEND_URL = 'https://f825cf52-3749-450b-9e97-992197c53850-00-bx2t11c4s6f.worf.replit.dev';
 
     // --- App Navigation ---
     function showScreen(screenName) {
