@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knox Bundles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="screen">
+        <div class="logo">K</div>
+        <h1>Knox Bundles</h1>
+    </div>
+
+    <!-- Network Selection Screen -->
+    <div id="network-screen" class="screen" style="display: none;">
+        <h2>Select a Network</h2>
+        <div id="network-list" class="network-grid">
+            <div class="network-card" data-network="MTN">
+                <h3>MTN</h3>
+            </div>
+            <div class="network-card" data-network="TELECEL">
+                <h3>TELECEL</h3>
+            </div>
+            <div class="network-card" data-network="AIRTELTIGO">
+                <h3>AIRTELTIGO</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bundle Selection Screen -->
+    <div id="bundle-screen" class="screen" style="display: none;">
+        <button id="back-to-networks" class="btn back-btn">&larr; Back to Networks</button>
+        <h2>Select a Bundle</h2>
+        <div id="bundle-list" class="bundle-grid">
+            <!-- Bundles will be loaded here by script.js -->
+        </div>
+    </div>
+
+    <!-- Order Form Screen -->
+    <div id="order-screen" class="screen" style="display: none;">
+        <h2>Complete Your Order</h2>
+        <form id="order-form">
+            <input type="hidden" id="selected-bundle-id" name="bundle_id">
+            <input type="hidden" id="selected-network" name="network">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="contact">Contact Info (Phone or Telegram @)</label>
+                <input type="text" id="contact" name="contact" required>
+            </div>
+            <button type="submit" class="btn">Submit Order</button>
+        </form>
+    </div>
+
+    <!-- Payment Screen -->
+    <div id="payment-screen" class="screen" style="display: none;">
+        <h2 id="payment-title">Payment Instructions</h2>
+        <div id="payment-details" class="payment-details-container">
+            <!-- Payment details will be loaded here -->
+        </div>
+        <p id="payment-note" class="payment-note"></p>
+        <p>A copy of these instructions has been sent to your Telegram DM.</p>
+        <button id="confirm-payment-btn" class="btn">I Have Paid</button>
+    </div>
+
+    <!-- Confirmation Screen -->
+    <div id="confirmation-screen" class="screen" style="display: none;">
+        <div class="checkmark">✓</div>
+        <h2>Order Confirmed!</h2>
+        <p>Your order is being processed. Thank you!</p>
+        <button id="continue-shopping" class="btn">Shop Again</button>
+    </div>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
